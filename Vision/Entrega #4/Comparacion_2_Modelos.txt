@@ -1,0 +1,58 @@
+CNN Sencillo
+
+RESULTADOS
+Accuracy: 90.21%
+Precision Macro: 88.97%
+Recall Macro: 86.37%
+F1-score Macro: 87.12%
+Precision Weighted: 90.60%
+Recall Weighted: 90.21%
+F1-score Weighted: 90.04%
+
+TIEMPO DE INFERENCIA
+Promedio: 4.3475 ms/imagen
+Mediana: 4.2972 ms/imagen
+Tiempo acumulado: 6.1257 segundos
+
+REPORTE DE CLASIFICACIÓN
+                precision    recall  f1-score   support
+
+   Common_Rust       0.98      0.92      0.95       495
+   Corn_Blight       0.78      0.91      0.84       363
+Gray_Leaf_Spot       0.83      0.62      0.71       177
+       Healthy       0.96      1.00      0.98       374
+
+      accuracy                           0.90      1409
+     macro avg       0.89      0.86      0.87      1409
+  weighted avg       0.91      0.90      0.90      1409
+
+
+
+
+MobileNet
+
+RESULTADOS
+Accuracy: 92.05%
+Precision Macro: 89.17%
+Recall Macro: 90.18%
+F1-score Macro: 89.59%
+Precision Weighted: 92.34%
+Recall Weighted: 92.05%
+F1-score Weighted: 92.14%
+
+TIEMPO DE INFERENCIA
+Promedio: 26.2053 ms/imagen
+Mediana: 26.0082 ms/imagen
+Tiempo acumulado: 36.9232 segundos
+
+REPORTE DE CLASIFICACIÓN
+                precision    recall  f1-score   support
+
+   Common_Rust       0.98      0.97      0.97       495
+   Corn_Blight       0.87      0.83      0.85       363
+Gray_Leaf_Spot       0.72      0.81      0.76       177
+       Healthy       0.99      0.99      0.99       374
+
+      accuracy                           0.92      1409
+     macro avg       0.89      0.90      0.90      1409
+  weighted avg       0.92      0.92      0.92      1409
